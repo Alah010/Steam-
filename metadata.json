@@ -1,0 +1,6 @@
+{
+  "name": "Vapor: Steam UA Clone & Cloud Gaming",
+  "description": "Steam-like store with live library, real in-browser cloud gaming, Gabe Newell AI companion chat, and Steam Support ticket system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
